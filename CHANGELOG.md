@@ -2,6 +2,9 @@
 
 <!-- do not remove -->
 
+## 0.0.7
+The package ships the Apache-2.0 `LICENSE` file. Before, it shipped none.
+
 ## 0.0.6
 A fire that returns `None` or `''` and uses no items leaves no note. Before, it left a note with the text `null`.
 
