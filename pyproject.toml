@@ -26,9 +26,9 @@ dependencies = [
     "fastcore>=2.2.15",
 ]
 
-[project.entry-points.nbdev]
-pobblebonk = "pobblebonk._modidx:d"
 
+[project.entry-points.fastship]
+pobblebonk = "pobblebonk._modidx:d"
 [project.urls]
 Repository = "https://github.com/vedicreader/pobblebonk"
 Documentation = "https://vedicreader.github.io/pobblebonk/"
@@ -41,8 +41,6 @@ dev = [
     "python-crontab>=3.2",
 ]
 
-[tool.nbdev]
-
 [tool.hatch.build.targets.wheel]
 packages = ["pobblebonk"]
 
@@ -52,9 +50,18 @@ include = ["/pobblebonk", "/README.md", "/pyproject.toml"]
 [tool.hatch.version]
 path = "pobblebonk/__init__.py"
 
+[tool.fastship]
+ship-path = "nbs"
+math = "dollars"
+title = "pobblebonk"
+site-url = "https://vedicreader.github.io/pobblebonk"
+description = "the clock and the notebook for an agent: schedules, lists and notes on honker, in one file"
+open-graph = true
+twitter-card = true
+toc = true
 [dependency-groups]
 dev = [
-    "nbdev>=3.3.12",
+    "fastship>=0.1.56",
     "notebook>=7.6.1",
     "slopometer>=0.0.1",
 ]
